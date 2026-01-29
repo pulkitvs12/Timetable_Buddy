@@ -123,6 +123,25 @@ LSP-6/
 
 ---
 
+## 🗄️ Database Setup & Recovery
+
+This project uses MongoDB. If the database or collections are deleted, 
+the project can be restored by following these steps.
+
+### Option 1: MongoDB Atlas (Recommended)
+
+1. Create a new database in MongoDB Atlas
+2. Copy the connection string
+3. Update `backend/.env`
+
+```env
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/college_scheduling
+```
+
+4. Restart backend server
+5. Collections will be auto-created when API requests are made
+Note: MongoDB collections are created automatically using Mongoose schemas.
+
 ## ⚙️ Environment Variables
 
 ### Backend (`backend/.env`)
